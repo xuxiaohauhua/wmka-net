@@ -14,7 +14,6 @@ from utils.misc import thresh_OTSU, ReScaleSize, Crop
 # from utils.model_eval import eval
 
 
-
 DATABASE = 'chasedb1-pre/'
 
 #
